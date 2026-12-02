@@ -486,12 +486,12 @@ links:
       avatar: https://blog.fmyron.com/img/avatar.png  # https://avatars.githubusercontent.com/u/73187647
     - title: YANFD
       intro:
-      link: https://gallery.yanfd.cn/ # https://www.yanfd.cn/
-      avatar: https://p.ipic.vip/ykphvk.jpg # https://www.yanfd.cn/img/favicon.png
-    - title: 熊谷 凌
-      intro:
-      link: https://furryr.github.io/
-      avatar: https://avatars.githubusercontent.com/u/55276797
+      link: https://www.yanfd.tech/
+      avatar: https://p.ipic.vip/ykphvk.jpg # https://avatars.githubusercontent.com/u/70418161
+    - title: 熊谷凌的博客
+      intro: 何卒よろしくお願いします。
+      link: https://furryr.is-a.dev/ # https://furryr.github.io/
+      avatar: https://furryr.is-a.dev/favicon.avif # https://avatars.githubusercontent.com/u/55276797
     - title: 阿方的博客
       intro: 现实的引力太过沉重，任何飞扬的思想都会砰然坠地。
       link: https://fang.blog.miri.site/
@@ -507,7 +507,7 @@ links:
     - title: 渣渣120
       intro:
       link: https://zhazha120.cn/
-      avatar: /img/links/zhazha120.jpg  # https://avatars.githubusercontent.com/u/52521836
+      avatar: /img/links/zhazha120.svg  # https://avatars.githubusercontent.com/u/52521836
     - title: 是只林风呐
       intro: 来点奇奇怪怪的- < )
       link: https://linfun.top/
@@ -522,8 +522,8 @@ links:
       avatar: https://satinau.cn/favicon.ico
     - title: 筝泽 & 冬浦
       intro: 嗷？
-      link: http://furzhengze.top/
-      avatar: http://furzhengze.top/upload/1729840291079.png
+      link: '#' # http://furzhengze.top/
+      avatar: /img/links/furzhengze.jpg # http://furzhengze.top/upload/1729840291079.png
     - title: 中二蘑菇的小角落
       intro: 一只狐狸敲出的一个奇迹
       link: https://imfurry.com/

@@ -472,10 +472,12 @@ links:
   banner_img_height: 60
   banner_mask_alpha: 0.5
   items:
+    # Self
     - title: F_Qilin
       intro: 为什么要在这里放自己的？
       link: https://fqilin.top/
       avatar: https://avatars.githubusercontent.com/u/56470931
+    # Friends
     - title: Billchenchina
       intro:
       link: https://billchen.bid/
@@ -536,6 +538,11 @@ links:
       intro: 呆浩的个人博客
       link: https://furryxh.cn/
       avatar: https://furryxh.cn/assets/art17.webp
+    - title: Hello I'm 0o酱
+      intro: 光阴如梦，昨日随风
+      link: https://blog.im0o.top/
+      avatar: https://image.im0o.top/files/202112021204213.jpg
+    # Organizations
     - title: 毛窝
       intro: 发现毛毛们在互联网上的小角落
       link: https://maowo.space/
@@ -544,6 +551,7 @@ links:
       intro: 做四四方方的动画
       link: https://space.bilibili.com/269076545
       avatar: /img/links/varcade.png
+    # Others
     - title: Varcade-BL Rig
       intro: 不再更新的MC人模
       link: https://varcade-bl.readthedocs.io/

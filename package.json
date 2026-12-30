@@ -1,6 +1,6 @@
 {
   "name": "blog-fqilin",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "private": true,
   "scripts": {
     "build": "hexo generate",
@@ -8,10 +8,22 @@
     "deploy": "hexo deploy",
     "server": "hexo clean && hexo server --draft"
   },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": ">=22",
+      "onFail": "download"
+    },
+    "packageManager": {
+      "name": "npm",
+      "version": ">=10",
+      "onFail": "download"
+    }
+  },
   "hexo": {
     "version": "8.1.2"
   },
-  "dependencies": {
+  "devDependencies": {
     "@minify-html/node": "^0.18.1",
     "hexo": "^8.1.2",
     "hexo-blog-encrypt": "^4.3.0",
@@ -27,7 +39,6 @@
     "hexo-theme-fluid": "^1.9.9"
   },
   "allowScripts": {
-    "hexo-util@3.3.0": true,
-    "hexo-util@4.0.0": true
+    "hexo-util": true
   }
 }
